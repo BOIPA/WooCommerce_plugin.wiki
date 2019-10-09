@@ -1,1 +1,1 @@
-Welcome to the WooCommerce wiki!
+Welcome to the BOIPA for WooCommerce wiki!
