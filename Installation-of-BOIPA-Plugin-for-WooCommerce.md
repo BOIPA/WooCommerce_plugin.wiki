@@ -1,13 +1,13 @@
 ## Introduction
-This manual is for the installation, configuration and the use of the payment module for WooCommerce and Intelligent Payments. 
+This manual is for the installation, configuration and the use of the payment module for WooCommerce and BOIPA Payments. 
 
 System requirements:
 * PHP 7.0 or greater,refer to https://www.php.net/downloads.php 
 * WooCommerce 2.5 requires WordPress 4.1+, WooCommerce 2.6 requires WordPress 4.4+, refer to https://wordpress.org/download/
 * WP Memory limit of 128 MB or higher
 * MySQL 5.6 or greater (or MariaDB 10 or greater)
-* Intelligent Payments Merchant ID / password
-* Intelligent Payments payment plugin distribution package: woocommerce-gateway-boipa.zip
+* BOIPA Payments Merchant ID / password
+* BOIPA Payments plugin distribution package
 
 Before we dive into installation part, we have the below assumptions:
 * You have installed WordPress and WooCommerce properly
@@ -17,8 +17,6 @@ http://www.your_ecommerce_domain.com/anything    or http://your_public_ip:port/a
 The following are not supported by the plugin:
 http://localhost:anyport/anything  or http://127.0.0.1/anything 
 
-_There’s a server-to-server transmission between IPG gateway and the WooCommerce website. When transaction completes on IPG gateway, the gateway will notify merchant’s WooCommerce website asynchronously via HTTP post. If the website is not visible to IPG gateway, the HTTP post will fail. This results in the payment data in WooCommerce being inconsistent._
-
 Notes:
 * We recommend before getting started you take a full backup of your website.
 * Installation & screenshots are based on WordPress 5.1.1 and WooCommerce 3.6.1 version.
@@ -26,7 +24,7 @@ Notes:
  
 ## Installation & Configuration
 
-1.	Install the plugin (woocommerce-gateway-boipa.zip) like any WordPress extension by going to Plugins > Add New > Upload Plugin
+1.	Install the plugin like any WordPress extension by going to Plugins > Add New > Upload Plugin
 ![install1](https://user-images.githubusercontent.com/20408449/64354501-7ba82680-cff7-11e9-9ad3-bf808ed7b735.png)
  
 2.	Once installed you should see the message:
