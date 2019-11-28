@@ -50,14 +50,17 @@ Notes:
 ## Captures
 To capture a transaction, find the transaction you need to capture in the Orders section. To be eligible for capture it must have a status of "On hold".
 ![image](https://user-images.githubusercontent.com/20408449/69810800-98ae5900-11e4-11ea-854b-eaec02fd6be5.png)
+
 Click on the transaction to bring up the Edit order screen and on the right hand side of the screen you will see the Order actions dropdown. Select Capture Online and hit Update.
 ![image](https://user-images.githubusercontent.com/20408449/69811053-238f5380-11e5-11ea-89ba-b002830a8468.png)
+
 The status of the transaction will now change to Completed. You should also verify in the backoffice that the transaction status has changed from AUTHORIZED to SET FOR CAPTURE.
 
 ## Voids
+As with Captures, you can only void a transaction with a status of On hold. Simply locate the transaction in the Orders section, click on the transaction to bring up the Edit order screen and under Order actions select VOID Online.
+![image](https://user-images.githubusercontent.com/20408449/69812532-35bec100-11e8-11ea-9c6c-ec43c432310b.png)
 
-
-
+The status of the transaction will now change to Cancelled. You should also verify in the backoffice that the transaction status has changed from AUTHORIZED to VOID.
 
 ## Refunds
 To carry out a refund is simple.
