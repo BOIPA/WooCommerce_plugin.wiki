@@ -32,7 +32,7 @@ Notes:
 	
 3.	Then click Activate Plugin button to activate this payment plugin. 
 4.	Next go to Plugins > Installed Plugins, click on the Settings to go to the Payments Settings page:
-![install4](https://user-images.githubusercontent.com/20408449/64354780-fb35f580-cff7-11e9-98ec-6e8f8a39960a.png)
+![install4](https://github.com/learyeoin/media/blob/master/WooBOIPAActivate.PNG)
 
 5.	On the Payment Settings page you will see the following form fields which must be populated. Please enter them with below values and click ‘Save Changes’ button. All fields are required.
 * Check on the Enable BOIPA Gateway checkbox to enable the payment gateway 
