@@ -28,7 +28,7 @@ Notes:
 ![install1](https://user-images.githubusercontent.com/20408449/64354501-7ba82680-cff7-11e9-9ad3-bf808ed7b735.png)
  
 2.	Once installed you should see the message:
-![install2](https://user-images.githubusercontent.com/20408449/64354628-b4e09680-cff7-11e9-9f88-1929d4c290bc.png)
+![install2](https://github.com/learyeoin/media/blob/master/WooBOIPAInstall.PNG)
 	
 3.	Then click Activate Plugin button to activate this payment plugin. 
 4.	Next go to Plugins > Installed Plugins, click on the Settings to go to the Payments Settings page:
