@@ -16,7 +16,7 @@ Before we dive into installation part, we have the below assumptions:
 http://www.your_ecommerce_domain.com/anything    or http://your_public_ip:port/anything  
 The following are not supported by the plugin:
 http://localhost:anyport/anything  or http://127.0.0.1/anything 
-WooCommerce Blocks will disable the use of this plugin.
+* WooCommerce Blocks is not being used as it will disable the use of this plugin.
 
 Notes:
 * We recommend before getting started you take a full backup of your website.
